@@ -1,0 +1,90 @@
+:root{
+  --primary: #1B7F3A;
+  --orange: #F58220;
+  --muted: #F7F7F8;
+}
+
+/* Utility additions */
+.text-primary{color:var(--primary)}
+.bg-primary{background-color:var(--primary)}
+.animate-fade{animation:fadeIn .9s ease both}
+.animate-slideUp{animation:slideUp .7s ease both}
+
+/* Hero slider */
+.hero-slider{position:relative}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;display:block}
+.hero-slide img{width:100%;height:100%;display:block;object-fit:cover}
+.hero-slide.active{opacity:1;position:relative}
+.hero-overlay{backdrop-filter:blur(4px)}
+.hero-dots button{width:10px;height:10px;border-radius:9999px;background:rgba(255,255,255,.6);border:1px solid rgba(0,0,0,.06)}
+.hero-dots button.active{background:var(--primary)}
+
+/* Modern card styles */
+.rounded-2xl{border-radius:1rem}
+.shadow-lg{box-shadow:0 10px 30px rgba(16,24,40,0.08)}
+.shadow-sm{box-shadow:0 4px 16px rgba(16,24,40,0.06)}
+
+/* Who we serve image placeholders */
+.serve-img{height:72px;width:72px;object-fit:cover;border-radius:.5rem}
+
+/* Lazy image placeholder */
+.lazy{filter:blur(2px);transition:filter .4s ease,opacity .4s ease}
+.lazy.loaded{filter:none;opacity:1}
+
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes slideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* Accessibility helpers */
+a:focus{outline:3px solid rgba(27,127,58,.15);outline-offset:3px}
+button:focus{outline:3px solid rgba(245,130,32,.12);outline-offset:3px}
+
+/* Form styles */
+input[type='text'],input[type='tel'],input[type='email'],textarea,input[type='number']{
+  width:100%;
+}
+
+/* Responsive adjustments */
+@media (min-width:1024px){
+  .hero-overlap{transform:translateY(0)}
+}
+
+/* Small performance: prefer system fonts */
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial}
+
+/* Typography override using Poppins from Google Fonts */
+body{font-family:'Poppins',Inter,system-ui,-apple-system,'Segoe UI',Roboto,"Helvetica Neue",Arial}
+
+/* Section containers */
+.max-w-7xl{max-width:84rem}
+
+/* Hero specifics */
+.hero-slider{position:relative}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease,transform .7s ease;display:block}
+.hero-slide img{width:100%;height:100%;display:block;object-fit:cover}
+.hero-slide.active{opacity:1;position:relative;transform:none}
+.hero-overlay{backdrop-filter:blur(4px)}
+.hero-dots{pointer-events:auto}
+.hero-dots button{width:10px;height:10px;border-radius:9999px;background:rgba(255,255,255,.6);border:1px solid rgba(0,0,0,.06)}
+.hero-dots button.active{background:var(--primary)}
+
+/* Enhanced cards */
+.rounded-3xl{border-radius:1.25rem}
+.rounded-2xl{border-radius:1rem}
+.shadow-xl{box-shadow:0 20px 50px rgba(16,24,40,0.12)}
+.shadow-lg{box-shadow:0 12px 30px rgba(16,24,40,0.08)}
+.shadow-sm{box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+
+/* Reveal animations */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* Stats */
+.stat-number{font-variant-numeric:tabular-nums}
+
+/* Testimonials */
+.testimonial-slide{min-height:220px}
+
+/* Responsive tweaks */
+@media (min-width:1024px){
+  .h-96{height:24rem}
+}

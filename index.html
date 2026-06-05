@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="EatOnTime — Subscription lunch box pickup & delivery in Warangal. Timely Meals, Happy Life." />
+    <meta name="keywords" content="EatOnTime, lunch delivery, Warangal, subscription, school lunch, college lunch, office lunch" />
+    <meta name="author" content="EatOnTime" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="EatOnTime — Timely Meals, Happy Life" />
+    <meta property="og:description" content="Subscription lunch box pickup & delivery in Warangal. Monthly subscription ₹999 — first 100 members." />
+    <meta property="og:image" content="/assets/hero-image-placeholder.jpg" />
+    <meta property="og:type" content="website" />
+
+    <title>EatOnTime — Timely Meals, Happy Life</title>
+    <link rel="icon" href="assets/favicon.png" />
+
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="antialiased text-gray-800 bg-white">
+    <!-- Sticky Header -->
+    <header id="site-header" class="fixed inset-x-0 top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="#home" class="flex items-center gap-3">
+            <img src="assets/logo-placeholder.jpeg" alt="EatOnTime logo" class="h-11 w-11 rounded-lg object-cover shadow-sm" />
+            <div class="hidden sm:block">
+              <h1 class="text-lg font-extrabold text-primary">EatOnTime</h1>
+              <p class="text-xs text-gray-500">Timely Meals, Happy Life</p>
+            </div>
+          </a>
+
+          <nav id="main-nav" class="hidden lg:flex items-center gap-8 text-sm font-medium" aria-label="Main navigation">
+            <a class="hover:text-primary transition" href="#how">How It Works</a>
+            <a class="hover:text-primary transition" href="#pricing">Pricing</a>
+            <a class="hover:text-primary transition" href="#areas">Service Areas</a>
+            <a class="hover:text-primary transition" href="#business">Business Partnerships</a>
+            <a class="hover:text-primary transition" href="#contact">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <a href="#register" class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-md bg-primary text-white text-sm font-semibold shadow">Register Now</a>
+            <div class="hidden lg:flex items-center gap-3">
+              <a href="tel:9121061849" class="text-sm text-gray-700 hover:text-primary">9121061849</a>
+            </div>
+            <button id="mobile-menu-button" class="lg:hidden p-2 rounded-md text-gray-600 focus:outline-none" aria-expanded="false" aria-label="Open menu">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-100">
+        <div class="px-4 pt-4 pb-6 space-y-3">
+          <a class="block text-sm text-gray-700" href="#how">How It Works</a>
+          <a class="block text-sm text-gray-700" href="#pricing">Pricing</a>
+          <a class="block text-sm text-gray-700" href="#areas">Service Areas</a>
+          <a class="block text-sm text-gray-700" href="#business">Business Partnerships</a>
+          <a class="block text-sm text-gray-700" href="#contact">Contact</a>
+          <a class="block mt-2 w-full text-center px-4 py-2 rounded-md bg-primary text-white font-medium" href="#register">Register Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="home" class="pt-24">
+
+      <!-- Premium Hero (split) -->
+      <section class="bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 space-y-6 animate-on-scroll">
+              <div class="inline-flex items-center gap-3 bg-orange-50 text-orange-600 px-3 py-1 rounded-full text-sm font-medium">Launch Offer — First 100 Members</div>
+              <h2 class="text-4xl sm:text-5xl font-extrabold leading-tight">Healthy Home Food. Picked Up From Your Door. Delivered On Time.</h2>
+              <p class="text-gray-600 text-lg">Trusted by parents across Warangal — we collect lunchboxes from homes and deliver fresh, hygienic meals safely to schools, colleges and offices.</p>
+
+              <div class="flex flex-wrap gap-3 mt-4">
+                <a href="#register" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-primary text-white text-base font-semibold shadow-lg">Register Now</a>
+                <a href="https://wa.me/919121061849" class="inline-flex items-center gap-2 px-5 py-3 rounded-md border border-orange-300 text-orange-600 font-semibold">WhatsApp Us</a>
+              </div>
+
+              <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="bg-gray-50 p-3 rounded-lg shadow-sm flex items-start gap-3">
+                  <div class="h-10 w-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-bold">✓</div>
+                  <div>
+                    <div class="text-sm font-semibold">Safe Handling</div>
+                    <div class="text-xs text-gray-500">Sanitized containers & trained staff</div>
+                  </div>
+                </div>
+                <div class="bg-gray-50 p-3 rounded-lg shadow-sm flex items-start gap-3">
+                  <div class="h-10 w-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-bold">⏱</div>
+                  <div>
+                    <div class="text-sm font-semibold">On-Time Delivery</div>
+                    <div class="text-xs text-gray-500">Routes optimized for punctual drops</div>
+                  </div>
+                </div>
+                <div class="bg-gray-50 p-3 rounded-lg shadow-sm flex items-start gap-3">
+                  <div class="h-10 w-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center font-bold">⭐</div>
+                  <div>
+                    <div class="text-sm font-semibold">Trusted by Parents</div>
+                    <div class="text-xs text-gray-500">Background-checked staff & reviews</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 flex items-center gap-4 text-sm text-gray-500">
+                <div class="flex items-center gap-2"><span class="font-semibold text-primary">₹999</span><span class="line-through">₹1499</span></div>
+                <div class="text-xs bg-green-50 text-green-700 px-2 py-1 rounded">First 100 Members</div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 animate-on-scroll">
+              <div class="hero-slider rounded-2xl shadow-xl overflow-hidden">
+                <div class="hero-slide active">
+                  <img data-src="assets/ai-hero.jpg" alt="Pickup and delivery" class="w-full h-[420px] object-cover block lazy" />
+                </div>
+                <div class="hero-slide">
+                  <img data-src="assets/ai-hero-2.jpg" alt="Fresh home meals" class="w-full h-[420px] object-cover block lazy" />
+                </div>
+                <div class="hero-slide">
+                  <img data-src="assets/ai-hero-3.jpg" alt="Delivery to school" class="w-full h-[420px] object-cover block lazy" />
+                </div>
+                <div class="hero-overlay p-4 hidden sm:flex flex-col absolute left-6 bottom-6 bg-white/90 border border-gray-100 rounded-lg shadow-md">
+                  <span class="text-xs text-gray-500">Launch Offer</span>
+                  <div class="flex items-baseline gap-2">
+                    <span class="text-2xl font-bold text-primary">₹999</span>
+                    <span class="text-sm text-gray-500 line-through">₹1499</span>
+                  </div>
+                  <span class="text-xs text-orange-500">First 100 Members Only</span>
+                </div>
+                <div class="hero-dots absolute left-1/2 -translate-x-1/2 bottom-3 flex gap-2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Storytelling -->
+      <section id="story" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">How it works — Visual Story</h3>
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden animate-on-scroll">
+              <img src="assets/ai-step-1.jpg" alt="Parent packs lunch" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h4 class="font-semibold">Parent Packs Lunch</h4>
+                <p class="text-sm text-gray-500">Pack a nutritious home meal as usual.</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden animate-on-scroll">
+              <img src="assets/ai-step-2.jpg" alt="Pickup" class="w-full h-48 object-cover">
+              <div class="p-4"><h4 class="font-semibold">We Pick Up</h4><p class="text-sm text-gray-500">Our trained staff collects from your doorstep.</p></div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden animate-on-scroll">
+              <img src="assets/ai-step-3.jpg" alt="Delivery" class="w-full h-48 object-cover">
+              <div class="p-4"><h4 class="font-semibold">We Deliver On Time</h4><p class="text-sm text-gray-500">Delivered to schools and offices safely.</p></div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden animate-on-scroll">
+              <img src="assets/ai-step-4.jpg" alt="Child enjoys meal" class="w-full h-48 object-cover">
+              <div class="p-4"><h4 class="font-semibold">Child Enjoys Home Food</h4><p class="text-sm text-gray-500">Fresh meals that feel like home.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Animated Statistics -->
+      <section id="stats" class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="bg-white p-6 rounded-2xl shadow-sm animate-on-scroll">
+              <div class="text-3xl font-extrabold text-primary stat-number" data-target="99">0</div>
+              <div class="mt-2 text-sm text-gray-600">On-Time Delivery (%)</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm animate-on-scroll">
+              <div class="text-3xl font-extrabold text-primary stat-number" data-target="10000">0</div>
+              <div class="mt-2 text-sm text-gray-600">Safe Pickups (Monthly)</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm animate-on-scroll">
+              <div class="text-3xl font-extrabold text-primary stat-number" data-target="30">0</div>
+              <div class="mt-2 text-sm text-gray-600">Coverage Areas</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm animate-on-scroll">
+              <div class="text-3xl font-extrabold text-primary stat-number" data-target="4.9">0</div>
+              <div class="mt-2 text-sm text-gray-600">Customer Rating (⭐)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Hero -->
+      <section class="bg-gradient-to-b from-white to-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div class="space-y-6">
+              <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">Healthy Home Food Delivered On Time</h2>
+              <p class="text-gray-600">We collect lunch boxes from homes and deliver them safely to schools, colleges and offices across Warangal.</p>
+
+              <div class="flex flex-wrap gap-3">
+                <a href="#register" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-[#1B7F3A] text-white font-semibold shadow hover:scale-[1.01] transition">Register Now</a>
+                <a href="https://wa.me/919121061849" class="inline-flex items-center gap-2 px-4 py-3 rounded-md border border-[#F58220] text-[#F58220] font-semibold hover:bg-[#F58220]/10">WhatsApp Us</a>
+              </div>
+
+              <div class="mt-4 flex items-center gap-6">
+                <div class="flex items-center gap-3">
+                  <svg class="h-6 w-6 text-[#1B7F3A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4"></path></svg>
+                  <span class="text-sm text-gray-600">Safe Handling</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <svg class="h-6 w-6 text-[#1B7F3A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h4l3 10 4-18 3 6h4"></path></svg>
+                  <span class="text-sm text-gray-600">On-Time Delivery</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <svg class="h-6 w-6 text-[#1B7F3A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                  <span class="text-sm text-gray-600">Trusted by Parents</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative">
+              <div class="hero-slider rounded-2xl shadow-lg overflow-hidden">
+                <div class="hero-slide active">
+                  <img data-src="assets/hero-image-placeholder.jpg" alt="Fresh home meals" class="w-full h-96 object-cover block lazy" />
+                </div>
+                <div class="hero-slide">
+                  <img data-src="assets/hero-1.jpg" alt="Nutritious lunchboxes" class="w-full h-96 object-cover block lazy" />
+                </div>
+                <div class="hero-slide">
+                  <img data-src="assets/hero-2.jpg" alt="Delivery on time" class="w-full h-96 object-cover block lazy" />
+                </div>
+                <div class="hero-overlay p-4 hidden sm:flex flex-col absolute left-6 bottom-6 bg-white/95 border border-gray-100 rounded-lg shadow-md">
+                  <span class="text-xs text-gray-500">Launch Offer</span>
+                  <div class="flex items-baseline gap-2">
+                    <span class="text-2xl font-bold text-[#1B7F3A]">₹999</span>
+                    <span class="text-sm text-gray-500 line-through">₹1499</span>
+                  </div>
+                  <span class="text-xs text-orange-500">First 100 Members Only</span>
+                </div>
+                <div class="hero-dots absolute left-1/2 -translate-x-1/2 bottom-3 flex gap-2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="text-center">
+          <h3 class="text-2xl font-semibold">About EatOnTime</h3>
+          <p class="mt-3 text-gray-600">EatOnTime is a subscription-based lunch box pickup and delivery service operating in Warangal, Telangana. We bridge loving home-cooked meals and busy schedules — ensuring safe, timely meals reach children, students and professionals.</p>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section id="how" class="bg-gray-50 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">How It Works</h3>
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-[#1B7F3A]/10 text-[#1B7F3A]">🥣</div>
+              <h4 class="mt-4 font-semibold">Parent Packs Lunch</h4>
+              <p class="mt-2 text-sm text-gray-500">Pack a nutritious meal in your child's lunchbox.</p>
+            </div>
+
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-[#F58220]/10 text-[#F58220]">📦</div>
+              <h4 class="mt-4 font-semibold">We Pick Up</h4>
+              <p class="mt-2 text-sm text-gray-500">Our team collects boxes from your doorstep.</p>
+            </div>
+
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-[#1B7F3A]/10 text-[#1B7F3A]">⏱️</div>
+              <h4 class="mt-4 font-semibold">We Deliver On Time</h4>
+              <p class="mt-2 text-sm text-gray-500">Timely delivery to schools, colleges and offices.</p>
+            </div>
+
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-[#F58220]/10 text-[#F58220]">🍽️</div>
+              <h4 class="mt-4 font-semibold">Enjoy Fresh Home Food</h4>
+              <p class="mt-2 text-sm text-gray-500">Fresh, hygienic meals prepared with care.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Who We Serve (premium cards) -->
+      <section id="serve" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Who We Serve</h3>
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden animate-on-scroll">
+              <img src="assets/ai-serve-school.jpg" alt="School students" class="w-full h-44 object-cover">
+              <div class="p-6">
+                <h4 class="font-semibold">School Students</h4>
+                <p class="mt-2 text-sm text-gray-600">Pickup and delivery aligned with school timings and lunch schedules.</p>
+                <a href="#register" class="mt-4 inline-block text-primary font-semibold">Get started →</a>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden animate-on-scroll">
+              <img src="assets/ai-serve-college.jpg" alt="College students" class="w-full h-44 object-cover">
+              <div class="p-6">
+                <h4 class="font-semibold">College Students</h4>
+                <p class="mt-2 text-sm text-gray-600">Affordable subscriptions with flexible pick-up options for students.</p>
+                <a href="#register" class="mt-4 inline-block text-primary font-semibold">Reserve a slot →</a>
+              </div>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden animate-on-scroll">
+              <img src="assets/ai-serve-office.jpg" alt="Office employees" class="w-full h-44 object-cover">
+              <div class="p-6">
+                <h4 class="font-semibold">Office Employees</h4>
+                <p class="mt-2 text-sm text-gray-600">Corporate plans and team subscriptions with dedicated support.</p>
+                <a href="#business" class="mt-4 inline-block text-primary font-semibold">Enquire for teams →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing" class="bg-gradient-to-b from-white to-gray-50 py-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Premium Launch Pricing</h3>
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+            <div class="md:col-span-2 bg-white rounded-3xl p-8 shadow-xl animate-on-scroll">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-sm text-gray-500">Monthly Subscription</div>
+                  <div class="mt-2 text-5xl font-extrabold text-primary">₹999</div>
+                  <div class="text-sm text-gray-500 line-through">Regular ₹1499</div>
+                </div>
+                <div class="text-right">
+                  <div class="text-sm text-gray-500">Limited Offer</div>
+                  <div class="text-lg font-semibold text-orange-500">First 100 Members</div>
+                </div>
+              </div>
+              <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-600">
+                <li>Daily pickup & delivery (Mon–Fri)</li>
+                <li>Hygienic handling & insulated transport</li>
+                <li>Flexible pickup address</li>
+                <li>Pause or cancel anytime</li>
+              </ul>
+              <div class="mt-6 flex gap-3">
+                <a href="#register" class="px-6 py-3 bg-primary text-white rounded-xl font-semibold shadow-lg">Reserve My Slot</a>
+                <a href="#contact" class="px-6 py-3 border rounded-xl font-semibold">Contact Sales</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 shadow-sm animate-on-scroll">
+              <h4 class="font-semibold">What's Included</h4>
+              <ul class="mt-3 space-y-2 text-sm text-gray-600">
+                <li>Home-cooked meals from trusted kitchens</li>
+                <li>Insulated pickup & delivery</li>
+                <li>Customer support & SMS alerts</li>
+                <li>Discounted group/corporate plans</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose -->
+      <section id="why" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h3 class="text-2xl font-semibold text-center">Why Choose EatOnTime</h3>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+            <h4 class="font-semibold">On-Time Delivery</h4>
+            <p class="mt-2 text-sm text-gray-500">Timely schedules aligned with institutions.</p>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+            <h4 class="font-semibold">Safe & Hygienic</h4>
+            <p class="mt-2 text-sm text-gray-500">Trained staff and sanitized transit protocols.</p>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+            <h4 class="font-semibold">Home Food, Home Love</h4>
+            <p class="mt-2 text-sm text-gray-500">Meals prepared with family-style recipes.</p>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+            <h4 class="font-semibold">Reliable Service</h4>
+            <p class="mt-2 text-sm text-gray-500">Consistent experience you can count on.</p>
+          </div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center">
+            <h4 class="font-semibold">Affordable Subscription</h4>
+            <p class="mt-2 text-sm text-gray-500">Great value for daily convenience.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service Areas -->
+      <section id="areas" class="bg-gray-50 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Service Areas</h3>
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div class="p-6 bg-white rounded-lg shadow text-center">Warangal</div>
+            <div class="p-6 bg-white rounded-lg shadow text-center">Hanamkonda</div>
+            <div class="p-6 bg-white rounded-lg shadow text-center">Kazipet</div>
+            <div class="p-6 bg-white rounded-lg shadow text-center">Subedari</div>
+            <div class="p-6 bg-white rounded-lg shadow text-center">Hunter Road</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parent Registration Form -->
+      <section id="register" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h3 class="text-2xl font-semibold text-center">Parent Registration</h3>
+        <form name="parent-registration" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-6 bg-white p-6 rounded-xl shadow-sm grid grid-cols-1 gap-4" aria-label="Parent registration form">
+          <input type="hidden" name="form-name" value="parent-registration" />
+          <p class="hidden"><label>Don’t fill this out if you're human: <input name="bot-field"></label></p>
+          <label class="flex flex-col">
+            <span class="text-sm font-medium">Parent Name</span>
+            <input name="parent_name" required class="mt-1 p-2 border rounded-md" placeholder="e.g. Ramesh Kumar" />
+          </label>
+          <label class="flex flex-col">
+            <span class="text-sm font-medium">Mobile Number</span>
+            <input name="mobile" type="tel" pattern="[0-9]{10}" required class="mt-1 p-2 border rounded-md" placeholder="10-digit mobile number" />
+          </label>
+          <label class="flex flex-col">
+            <span class="text-sm font-medium">Child Name</span>
+            <input name="child_name" required class="mt-1 p-2 border rounded-md" />
+          </label>
+          <label class="flex flex-col">
+            <span class="text-sm font-medium">School Name</span>
+            <input name="school" required class="mt-1 p-2 border rounded-md" />
+          </label>
+          <label class="flex flex-col">
+            <span class="text-sm font-medium">Pickup Address</span>
+            <input name="address" required class="mt-1 p-2 border rounded-md" />
+          </label>
+          <label class="flex flex-col">
+            <span class="text-sm font-medium">Number of Children</span>
+            <input name="num_children" type="number" min="1" value="1" required class="mt-1 p-2 border rounded-md" />
+          </label>
+          <div class="flex gap-3">
+            <button type="submit" class="px-4 py-2 rounded-md bg-[#1B7F3A] text-white font-semibold">Submit Registration</button>
+            <button type="reset" class="px-4 py-2 rounded-md border">Reset</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="py-16 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">What Parents Say</h3>
+          <div class="mt-8 relative">
+            <div id="testimonial-slider" class="overflow-hidden rounded-2xl shadow-lg bg-white">
+              <div class="testimonial-slide p-8 text-center">
+                <img src="assets/ai-testimonial-1.jpg" class="mx-auto h-20 w-20 rounded-full object-cover mb-4" alt="Parent">
+                <p class="text-gray-700">“EatOnTime has been a lifesaver — my child loves the meals and they always reach school on time.”</p>
+                <div class="mt-3 font-semibold">S. Reddy — Parent</div>
+              </div>
+              <div class="testimonial-slide p-8 text-center hidden">
+                <img src="assets/ai-testimonial-2.jpg" class="mx-auto h-20 w-20 rounded-full object-cover mb-4" alt="Parent">
+                <p class="text-gray-700">“Reliable and hygienic — great value for money.”</p>
+                <div class="mt-3 font-semibold">P. Sharma — Parent</div>
+              </div>
+            </div>
+            <div class="mt-4 flex justify-center gap-3">
+              <button id="prev-testimonial" class="p-2 rounded-full bg-white shadow">◀</button>
+              <button id="next-testimonial" class="p-2 rounded-full bg-white shadow">▶</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coverage Map -->
+      <section id="coverage" class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Service Coverage</h3>
+          <div class="mt-6 bg-white rounded-2xl shadow-lg overflow-hidden">
+            <img src="assets/map-placeholder.jpg" alt="Coverage map" class="w-full h-80 object-cover">
+            <div class="p-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="text-sm"><strong>Areas:</strong> Warangal, Hanamkonda, Kazipet, Subedari, Hunter Road</div>
+              <div class="text-sm"><strong>Reach:</strong> 30+ localities and expanding</div>
+              <div class="text-sm"><strong>Enterprise:</strong> Schools & corporate partnerships available</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business Partnerships -->
+      <section id="business" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Business & School Partnerships</h3>
+          <p class="text-center text-gray-600 mt-2">Partner with EatOnTime for staff meals, bulk subscriptions and institutional support.</p>
+          <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
+            <img src="assets/partner-1.png" alt="Partner" class="mx-auto h-16 object-contain">
+            <img src="assets/partner-2.png" alt="Partner" class="mx-auto h-16 object-contain">
+            <img src="assets/partner-3.png" alt="Partner" class="mx-auto h-16 object-contain">
+            <img src="assets/partner-4.png" alt="Partner" class="mx-auto h-16 object-contain">
+          </div>
+          <div class="mt-6 text-center"><a href="#business" class="px-6 py-3 bg-primary text-white rounded-xl">Become a Partner</a></div>
+        </div>
+      </section>
+
+      <!-- Business Enquiry Form -->
+      <section id="business" class="bg-gray-50 py-12">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Business Enquiry</h3>
+          <form name="business-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-6 bg-white p-6 rounded-xl shadow-sm grid grid-cols-1 gap-4">
+            <input type="hidden" name="form-name" value="business-enquiry" />
+            <p class="hidden"><label>Don’t fill this out if you're human: <input name="bot-field"></label></p>
+            <label class="flex flex-col"><span class="text-sm font-medium">Name</span><input name="name" required class="mt-1 p-2 border rounded-md" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Organization</span><input name="organization" class="mt-1 p-2 border rounded-md" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Mobile Number</span><input name="mobile" type="tel" pattern="[0-9]{10}" required class="mt-1 p-2 border rounded-md" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Email</span><input name="email" type="email" class="mt-1 p-2 border rounded-md" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Message</span><textarea name="message" rows="4" class="mt-1 p-2 border rounded-md"></textarea></label>
+            <div class="flex gap-3"><button type="submit" class="px-4 py-2 rounded-md bg-[#1B7F3A] text-white font-semibold">Send Enquiry</button><button type="reset" class="px-4 py-2 rounded-md border">Reset</button></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h3 class="text-2xl font-semibold text-center">Frequently Asked Questions</h3>
+        <div class="mt-6 space-y-4">
+          <details class="p-4 bg-white rounded-lg shadow-sm"><summary class="font-medium">How does the service work?</summary><p class="mt-2 text-sm text-gray-600">We pick up lunch boxes from your doorstep and deliver them to the institution on scheduled times every weekday.</p></details>
+          <details class="p-4 bg-white rounded-lg shadow-sm"><summary class="font-medium">Which schools are covered?</summary><p class="mt-2 text-sm text-gray-600">We currently serve most schools and colleges across Warangal, Hanamkonda and Kazipet. Check with our team for specific institutions.</p></details>
+          <details class="p-4 bg-white rounded-lg shadow-sm"><summary class="font-medium">What are pickup timings?</summary><p class="mt-2 text-sm text-gray-600">Pickup timings are scheduled in the morning between 7:00 AM and 9:30 AM depending on your locality and the institution's start time.</p></details>
+          <details class="p-4 bg-white rounded-lg shadow-sm"><summary class="font-medium">Can I register more than one child?</summary><p class="mt-2 text-sm text-gray-600">Yes — add multiple children in the registration form or contact us to manage multiple subscriptions.</p></details>
+          <details class="p-4 bg-white rounded-lg shadow-sm"><summary class="font-medium">How do payments work?</summary><p class="mt-2 text-sm text-gray-600">Payments are collected monthly via UPI, bank transfer or in-person collection. We provide receipts for every subscription.</p></details>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="bg-gradient-to-b from-white to-gray-50 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h3 class="text-2xl font-semibold">Contact</h3>
+            <p class="mt-3 text-gray-600">Call or WhatsApp us to get help registering or ask questions.</p>
+            <ul class="mt-4 space-y-3">
+              <li><a href="tel:9121061849" class="inline-flex items-center gap-2 px-3 py-2 bg-white rounded shadow">📞 9121061849</a></li>
+              <li><a href="tel:9949919473" class="inline-flex items-center gap-2 px-3 py-2 bg-white rounded shadow">📞 9949919473</a></li>
+              <li><a href="tel:8074301096" class="inline-flex items-center gap-2 px-3 py-2 bg-white rounded shadow">📞 8074301096</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-semibold">Our Location</h4>
+            <div class="mt-3 bg-white rounded-lg shadow overflow-hidden h-64 flex items-center justify-center text-gray-400">Google Maps placeholder</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Floating buttons -->
+    <a aria-label="WhatsApp" href="https://wa.me/919121061849" class="fixed right-4 bottom-28 z-50 bg-[#25D366] p-3 rounded-full shadow-lg text-white hidden sm:flex items-center justify-center" id="float-wa">WA</a>
+    <a aria-label="Call" href="tel:9121061849" class="fixed left-4 bottom-28 z-50 bg-[#1B7F3A] p-3 rounded-full shadow-lg text-white hidden sm:flex items-center justify-center" id="float-call">Call</a>
+
+    <!-- Sticky mobile CTA -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 sm:hidden">
+      <div class="flex items-center justify-between max-w-6xl mx-auto px-4 py-3 bg-white border-t border-gray-200">
+        <div class="flex items-center gap-3">
+          <div class="text-sm font-semibold">Launch Offer ₹999</div>
+          <div class="text-xs text-gray-500 line-through">₹1499</div>
+        </div>
+        <a href="#register" class="px-4 py-2 bg-[#F58220] text-white rounded-md">Register</a>
+      </div>
+    </div>
+
+    <footer class="mt-12 bg-white border-t border-gray-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <h4 class="font-semibold text-[#1B7F3A]">EatOnTime</h4>
+          <p class="text-sm text-gray-600">Eat On Time, Because Every Meal Matters</p>
+        </div>
+        <div>
+          <h5 class="font-medium">Quick Links</h5>
+          <ul class="mt-2 space-y-1 text-sm text-gray-600">
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-medium">Contact</h5>
+          <p class="text-sm text-gray-600">9121061849 | 9949919473 | 8074301096</p>
+        </div>
+      </div>
+      <div class="text-center py-4 text-sm text-gray-500">© <span id="year"></span> EatOnTime. All rights reserved.</div>
+    </footer>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="EatOnTime — Subscription lunch box pickup & delivery in Warangal. Timely Meals, Happy Life." />
+    <meta name="keywords" content="EatOnTime, lunch delivery, Warangal, subscription, school lunch, college lunch, office lunch" />
+    <meta name="author" content="EatOnTime" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="EatOnTime — Timely Meals, Happy Life" />
+    <meta property="og:description" content="Subscription lunch box pickup & delivery in Warangal. Monthly subscription ₹999 — first 100 members." />
+    <meta property="og:image" content="assets/hero-image-placeholder.jpg" />
+    <meta property="og:type" content="website" />
+
+    <title>EatOnTime — Timely Meals, Happy Life</title>
+    <link rel="icon" href="assets/favicon.png" />
+
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="antialiased text-gray-800 bg-white">
+
+    <!-- Sticky Header -->
+    <header id="site-header" class="fixed inset-x-0 top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="#home" class="flex items-center gap-3">
+            <img src="assets/logo-placeholder.jpeg" alt="EatOnTime logo" class="h-10 w-10 rounded-md object-cover" />
+            <div class="hidden sm:block">
+              <h1 class="text-lg font-semibold text-primary">EatOnTime</h1>
+              <p class="text-xs text-gray-500">Timely Meals, Happy Life</p>
+            </div>
+          </a>
+
+          <nav id="main-nav" class="hidden md:flex items-center gap-6" aria-label="Main navigation">
+            <a class="nav-link text-sm text-gray-700 hover:text-primary" href="#home">Home</a>
+            <a class="nav-link text-sm text-gray-700 hover:text-primary" href="#how">How It Works</a>
+            <a class="nav-link text-sm text-gray-700 hover:text-primary" href="#pricing">Pricing</a>
+            <a class="nav-link text-sm text-gray-700 hover:text-primary" href="#areas">Service Areas</a>
+            <a class="nav-link text-sm text-gray-700 hover:text-primary" href="#business">Business Enquiries</a>
+            <a class="nav-link text-sm text-gray-700 hover:text-primary" href="#contact">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <a href="#register" class="hidden md:inline-block px-4 py-2 rounded-md bg-primary text-white text-sm font-medium hover:brightness-105">Register Now</a>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-600 focus:outline-none" aria-expanded="false" aria-label="Open menu">
+              <svg id="hamburger" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-gray-100">
+        <div class="px-4 pt-4 pb-6 space-y-3">
+          <a class="block text-sm text-gray-700" href="#home">Home</a>
+          <a class="block text-sm text-gray-700" href="#how">How It Works</a>
+          <a class="block text-sm text-gray-700" href="#pricing">Pricing</a>
+          <a class="block text-sm text-gray-700" href="#areas">Service Areas</a>
+          <a class="block text-sm text-gray-700" href="#business">Business Enquiries</a>
+          <a class="block text-sm text-gray-700" href="#contact">Contact</a>
+          <a class="block mt-2 w-full text-center px-4 py-2 rounded-md bg-primary text-white font-medium" href="#register">Register Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="home" class="pt-20">
+      <!-- Hero -->
+      <section class="bg-gradient-to-b from-white to-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div class="space-y-6">
+              <div class="inline-flex items-center gap-2 bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm">Limited Offer — First 100 Members</div>
+              <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">Healthy Home Food Delivered On Time</h2>
+              <p class="text-gray-600">We collect lunch boxes from homes and deliver them safely to schools, colleges and offices across Warangal.</p>
+
+              <div class="flex flex-wrap gap-3">
+                <a href="#register" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-primary text-white font-semibold shadow hover:scale-[1.01] transition">Register Now</a>
+                <a href="https://wa.me/919121061849" class="inline-flex items-center gap-2 px-4 py-3 rounded-md border border-orange-400 text-orange-600 font-semibold hover:bg-orange-50">WhatsApp Us</a>
+              </div>
+
+              <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="flex items-center gap-3 p-3 bg-white rounded-lg shadow-sm">
+                  <svg class="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                  <div>
+                    <div class="text-sm font-semibold">Safe Handling</div>
+                    <div class="text-xs text-gray-500">Sanitized containers & trained staff</div>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-white rounded-lg shadow-sm">
+                  <svg class="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3M3 11h18M5 21h14a2 2 0 002-2V11H3v8a2 2 0 002 2z"/></svg>
+                  <div>
+                    <div class="text-sm font-semibold">On-Time Delivery</div>
+                    <div class="text-xs text-gray-500">Reliable pickups and punctual drops</div>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-white rounded-lg shadow-sm">
+                  <svg class="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 1.343-3 3v3h6v-3c0-1.657-1.343-3-3-3zM6 20h12"/></svg>
+                  <div>
+                    <div class="text-sm font-semibold">Trusted by Parents</div>
+                    <div class="text-xs text-gray-500">Trusted across schools & offices</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative">
+              <img src="assets/hero-image-placeholder.jpg" alt="Fresh home meals" class="w-full rounded-2xl shadow-lg object-cover max-h-96 mx-auto" />
+              <div class="absolute -bottom-6 left-6 bg-white/95 border border-gray-100 rounded-lg p-4 shadow-md hidden sm:flex flex-col">
+                <span class="text-xs text-gray-500">Launch Offer</span>
+                <div class="flex items-baseline gap-2">
+                  <span class="text-2xl font-bold text-primary">₹999</span>
+                  <span class="text-sm text-gray-500 line-through">₹1499</span>
+                </div>
+                <span class="text-xs text-orange-500">First 100 Members Only</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="text-center">
+          <h3 class="text-2xl font-semibold">About EatOnTime</h3>
+          <p class="mt-3 text-gray-600">EatOnTime is a subscription-based lunch box pickup and delivery service operating in Warangal, Telangana. We partner with families and trusted kitchens to deliver fresh, home-style meals to schools, colleges and workplaces — safely and on time.</p>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section id="how" class="bg-gray-50 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">How It Works</h3>
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">1</div>
+              <h4 class="mt-4 font-semibold">Parent Packs Lunch</h4>
+              <p class="mt-2 text-sm text-gray-500">Pack a nutritious meal at home.</p>
+            </div>
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">2</div>
+              <h4 class="mt-4 font-semibold">We Pick Up</h4>
+              <p class="mt-2 text-sm text-gray-500">We collect lunch boxes from your doorstep.</p>
+            </div>
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">3</div>
+              <h4 class="mt-4 font-semibold">We Deliver On Time</h4>
+              <p class="mt-2 text-sm text-gray-500">Delivered to schools, colleges and offices.</p>
+            </div>
+            <div class="p-6 bg-white rounded-xl shadow-sm text-center animate-on-scroll">
+              <div class="mx-auto h-12 w-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">4</div>
+              <h4 class="mt-4 font-semibold">Enjoy Fresh Home Food</h4>
+              <p class="mt-2 text-sm text-gray-500">Fresh meals prepared with care.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose (features) -->
+      <section id="why" class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Why Parents Choose Us</h3>
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl p-6 shadow-sm animate-on-scroll">
+              <h4 class="font-semibold">On-Time Delivery</h4>
+              <p class="mt-2 text-sm text-gray-600">Route optimization and real-time tracking keep meals punctual.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm animate-on-scroll">
+              <h4 class="font-semibold">Safe & Hygienic</h4>
+              <p class="mt-2 text-sm text-gray-600">Sanitized handling, insulated transport and food safety protocols.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm animate-on-scroll">
+              <h4 class="font-semibold">Home Food, Home Love</h4>
+              <p class="mt-2 text-sm text-gray-600">Meals prepared with family recipes and fresh ingredients.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm animate-on-scroll">
+              <h4 class="font-semibold">Reliable Service</h4>
+              <p class="mt-2 text-sm text-gray-600">Dedicated local support and consistent schedules.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm animate-on-scroll">
+              <h4 class="font-semibold">Affordable Subscription</h4>
+              <p class="mt-2 text-sm text-gray-600">Competitive pricing designed for families and workplaces.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+            <div class="p-8 bg-white rounded-2xl shadow-lg">
+              <div class="flex items-baseline gap-3">
+                <span class="text-4xl font-extrabold text-primary">₹999</span>
+                <span class="text-sm text-gray-500 line-through">₹1499</span>
+              </div>
+              <p class="mt-2 text-gray-600">Monthly subscription — Limited launch offer for first 100 members.</p>
+              <a href="#register" class="mt-6 inline-block px-5 py-3 rounded-md bg-orange text-white font-semibold">Reserve My Slot</a>
+            </div>
+            <div class="p-6 bg-white rounded-2xl shadow-sm">
+              <h4 class="font-semibold">What's Included</h4>
+              <ul class="mt-3 space-y-2 text-sm text-gray-600">
+                <li>Daily pickup & delivery</li>
+                <li>Fresh home-cooked meals</li>
+                <li>Hygienic handling & trained staff</li>
+                <li>Easy cancellation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose -->
+      <section id="why" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h3 class="text-2xl font-semibold text-center">Why Choose EatOnTime</h3>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center"><h4 class="font-semibold">On-Time Delivery</h4><p class="text-sm text-gray-500 mt-2">We track routes and ensure punctual drops.</p></div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center"><h4 class="font-semibold">Safe & Hygienic Handling</h4><p class="text-sm text-gray-500 mt-2">Sanitized and temperature-controlled handling.</p></div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center"><h4 class="font-semibold">Home Food, Home Love</h4><p class="text-sm text-gray-500 mt-2">Meals with the taste and care of home cooking.</p></div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center"><h4 class="font-semibold">Reliable Service</h4><p class="text-sm text-gray-500 mt-2">Consistent pickups and friendly staff.</p></div>
+          <div class="p-6 bg-white rounded-xl shadow-sm text-center"><h4 class="font-semibold">Affordable Subscription</h4><p class="text-sm text-gray-500 mt-2">Great value for daily wholesome meals.</p></div>
+        </div>
+      </section>
+
+      <!-- Service Areas -->
+      <section id="areas" class="bg-gray-50 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Service Areas</h3>
+          <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+            <div class="p-4 bg-white rounded-lg shadow text-center">Warangal</div>
+            <div class="p-4 bg-white rounded-lg shadow text-center">Hanamkonda</div>
+            <div class="p-4 bg-white rounded-lg shadow text-center">Kazipet</div>
+            <div class="p-4 bg-white rounded-lg shadow text-center">Subedari</div>
+            <div class="p-4 bg-white rounded-lg shadow text-center">Hunter Road</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parent Registration Form -->
+      <section id="register" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h3 class="text-2xl font-semibold text-center">Parent Registration</h3>
+        <form name="parent-registration" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-6 bg-white p-6 rounded-xl shadow-sm grid grid-cols-1 gap-4" aria-label="Parent registration form">
+          <input type="hidden" name="form-name" value="parent-registration" />
+          <p class="hidden"><label>Don’t fill this out if you're human: <input name="bot-field" /></label></p>
+          <label class="flex flex-col"><span class="text-sm font-medium">Parent Name</span><input required name="parent-name" type="text" class="mt-1 p-2 border rounded" placeholder="e.g. Ramesh Kumar" /></label>
+          <label class="flex flex-col"><span class="text-sm font-medium">Mobile Number</span><input required name="mobile" type="tel" pattern="[0-9]{10}" class="mt-1 p-2 border rounded" placeholder="10-digit mobile number" /></label>
+          <label class="flex flex-col"><span class="text-sm font-medium">Child Name</span><input required name="child-name" type="text" class="mt-1 p-2 border rounded" /></label>
+          <label class="flex flex-col"><span class="text-sm font-medium">School Name</span><input required name="school-name" type="text" class="mt-1 p-2 border rounded" /></label>
+          <label class="flex flex-col"><span class="text-sm font-medium">Pickup Address</span><input required name="pickup-address" type="text" class="mt-1 p-2 border rounded" /></label>
+          <label class="flex flex-col"><span class="text-sm font-medium">Number of Children</span><input required name="num-children" type="number" min="1" class="mt-1 p-2 border rounded" value="1" /></label>
+          <div class="flex gap-3"><button type="submit" class="px-4 py-2 bg-primary text-white rounded">Submit Registration</button><button type="reset" class="px-4 py-2 border rounded">Reset</button></div>
+        </form>
+      </section>
+
+      <!-- Business Enquiry Form -->
+      <section id="business" class="bg-gray-50 py-12">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-2xl font-semibold text-center">Business Enquiry</h3>
+          <form name="business-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-6 bg-white p-6 rounded-xl shadow-sm grid grid-cols-1 gap-4">
+            <input type="hidden" name="form-name" value="business-enquiry" />
+            <p class="hidden"><label>Don’t fill this out if you're human: <input name="bot-field" /></label></p>
+            <label class="flex flex-col"><span class="text-sm font-medium">Name</span><input required name="name" type="text" class="mt-1 p-2 border rounded" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Organization</span><input name="organization" type="text" class="mt-1 p-2 border rounded" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Mobile Number</span><input required name="mobile" type="tel" pattern="[0-9]{10}" class="mt-1 p-2 border rounded" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Email</span><input required name="email" type="email" class="mt-1 p-2 border rounded" /></label>
+            <label class="flex flex-col"><span class="text-sm font-medium">Message</span><textarea name="message" rows="4" class="mt-1 p-2 border rounded"></textarea></label>
+            <div class="flex gap-3"><button type="submit" class="px-4 py-2 bg-primary text-white rounded">Send Enquiry</button><button type="reset" class="px-4 py-2 border rounded">Reset</button></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h3 class="text-2xl font-semibold text-center">Frequently Asked Questions</h3>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <details class="p-4 bg-white rounded shadow"><summary class="font-semibold">How does the service work?</summary><div class="mt-2 text-sm text-gray-600">Pack lunch at home, our team picks it up and delivers to the destination on time.</div></details>
+          <details class="p-4 bg-white rounded shadow"><summary class="font-semibold">Which schools are covered?</summary><div class="mt-2 text-sm text-gray-600">We cover schools across Warangal, Hanamkonda, and Kazipet. Contact us to confirm specific schools.</div></details>
+          <details class="p-4 bg-white rounded shadow"><summary class="font-semibold">What are pickup timings?</summary><div class="mt-2 text-sm text-gray-600">Pickup typically happens between 8:00 AM and 9:30 AM depending on your location and school timing.</div></details>
+          <details class="p-4 bg-white rounded shadow"><summary class="font-semibold">Can I register more than one child?</summary><div class="mt-2 text-sm text-gray-600">Yes, the form supports multiple children. Choose number of children and provide details.</div></details>
+          <details class="p-4 bg-white rounded shadow"><summary class="font-semibold">How do payments work?</summary><div class="mt-2 text-sm text-gray-600">Payments are via UPI, netbanking or doorstep cash on first pickup for trial. We will provide secure payment options during signup.</div></details>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="bg-primary/5 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+          <div class="bg-white p-6 rounded-lg shadow">
+            <h3 class="text-lg font-semibold">Contact Us</h3>
+            <p class="mt-2 text-gray-600">Call or WhatsApp us to get started.</p>
+            <ul class="mt-4 space-y-3">
+              <li><a href="tel:9121061849" class="inline-flex items-center gap-3">9121061849</a></li>
+              <li><a href="tel:9949919473" class="inline-flex items-center gap-3">9949919473</a></li>
+              <li><a href="tel:8074301096" class="inline-flex items-center gap-3">8074301096</a></li>
+              <li><a target="_blank" rel="noopener" href="https://wa.me/919121061849" class="inline-flex items-center gap-3">WhatsApp Us</a></li>
+            </ul>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow">
+            <h3 class="text-lg font-semibold">Find Us</h3>
+            <div class="mt-4 bg-gray-100 rounded h-56 flex items-center justify-center text-gray-500">Google Maps Placeholder</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Floating actions -->
+    <a href="https://wa.me/919121061849" class="fixed right-4 bottom-24 z-50 bg-[#25D366] text-white p-3 rounded-full shadow-lg flex items-center gap-2" aria-label="WhatsApp" title="WhatsApp">
+      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.94 11.94 0 0012 0C5.37 0 .05 5.32.05 11.95a11.61 11.61 0 001.64 6.01L0 24l6.2-1.63a11.88 11.88 0 005.8 1.45h.02c6.63 0 12-5.37 12-12 0-3.2-1.25-6.19-3.7-8.29z"/></svg>
+    </a>
+    <a href="tel:9121061849" class="fixed left-4 bottom-24 z-50 bg-white text-primary p-3 rounded-full shadow-lg flex items-center gap-2" aria-label="Call" title="Call">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.28 3.84a1 1 0 01-.21 1.02L8.5 11.5a11.05 11.05 0 005 5l2.96-1.6a1 1 0 011.02-.21l3.84 1.28a1 1 0 01.68.95V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
+    </a>
+
+    <!-- Sticky mobile CTA -->
+    <div id="mobile-cta" class="fixed bottom-0 left-0 right-0 bg-primary text-white p-3 flex items-center justify-between gap-3 md:hidden z-40">
+      <div class="text-sm">Subscribe ₹999 / month</div>
+      <a href="#register" class="bg-white text-primary px-4 py-2 rounded">Register</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-12 bg-gray-900 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <div class="font-semibold text-lg">EatOnTime</div>
+          <div class="text-sm text-gray-300 mt-2">Eat On Time, Because Every Meal Matters</div>
+        </div>
+        <div>
+          <div class="font-semibold">Quick Links</div>
+          <ul class="mt-2 text-sm text-gray-300 space-y-1">
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-semibold">Contact</div>
+          <div class="mt-2 text-sm text-gray-300">9121061849 • 9949919473 • 8074301096</div>
+        </div>
+      </div>
+      <div class="text-center text-xs text-gray-500 py-4">© <span id="year"></span> EatOnTime. All rights reserved.</div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
